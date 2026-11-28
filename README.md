@@ -126,6 +126,7 @@
 | [3882-minimum-xor-path-in-a-grid](https://github.com/SOVIA-Z/leetcode/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/SOVIA-Z/leetcode/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/SOVIA-Z/leetcode/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/SOVIA-Z/leetcode/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -156,6 +157,7 @@
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/SOVIA-Z/leetcode/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/SOVIA-Z/leetcode/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/SOVIA-Z/leetcode/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/SOVIA-Z/leetcode/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -463,6 +465,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/SOVIA-Z/leetcode/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3731-find-missing-elements](https://github.com/SOVIA-Z/leetcode/tree/main/3731-find-missing-elements/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SOVIA-Z/leetcode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/SOVIA-Z/leetcode/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -523,6 +526,7 @@
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/SOVIA-Z/leetcode/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/SOVIA-Z/leetcode/tree/main/3296-minimum-number-of-seconds-to-make-mountain-height-zero/) | Medium |
 | [3620-network-recovery-pathways](https://github.com/SOVIA-Z/leetcode/tree/main/3620-network-recovery-pathways/) | Hard |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/SOVIA-Z/leetcode/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
