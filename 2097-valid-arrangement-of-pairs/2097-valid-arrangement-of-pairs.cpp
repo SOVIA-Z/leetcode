@@ -1,16 +1,16 @@
 class Solution {
 public:
     vector<vector<int>> validArrangement(vector<vector<int>>& pairs) {
-        unordered_map<int, vector<int>> into;  
+        unordered_map<int, vector<int>> into;  // into[b]: the starts of the pairs that end with b
         unordered_map<int, int> exits;
         for (auto& p : pairs) {
             into[p[1]].push_back(p[0]);
             ++exits[p[0]];
         }
 
-        int last = pairs[0][1];  
+        int last = pairs[0][1];  // anything on a cycle
         for (auto& [b, starts] : into)
-            if ((int)starts.size() > exits[b]) { 
+            if ((int)starts.size() > exits[b]) {  // more entries than exits
                 last = b;
                 break;
             }
